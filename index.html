@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kristel Anne Portfolio</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #d2e051;
+    color: white;
+}
+
+nav {
+    background: #f9fc4c;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav .logo {
+    font-weight: bold;
+    font-size: 22px;
+}
+
+nav a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.hero {
+    padding: 80px 40px;
+    background: linear-gradient(90deg, #d8f74e, #ca3db7);
+}
+
+.hero h1 {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.hero p {
+    margin-top: 10px;
+    width: 70%;
+}
+
+.hero-img {
+    float: right;
+    margin-top: -100px;
+}
+
+.about {
+    padding: 50px 40px;
+    background: #f82bf8;
+}
+
+.about h2 {
+    color: #edff4f;
+    font-size: 28px;
+}
+
+.about p {
+    max-width: 700px;
+}
+
+.services {
+    text-align: center;
+    padding: 60px 40px;
+}
+
+.services h2 {
+    color: #fd42e4;
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.service-boxes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.box {
+    background: #fc31fc;
+    width: 260px;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.box h3 {
+    color: #e0f859;
+}
+
+.contact {
+    padding: 60px 40px;
+    text-align: center;
+    background: #f335ea;
+}
+
+.contact h2 {
+    color: #ec41f1;
+    font-size: 30px;
+}
+
+.contact input, .contact textarea {
+    width: 90%;
+    max-width: 500px;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: none;
+}
+
+.contact button {
+    background: #be3bbe;
+    color: rgb(205, 219, 76);
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Kristel Anne</div>
+    <div class="menu">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<section class="hero" id="home">
+    <h4>IT Student</h4>
+    <h1>Hi, I'm Kristel Anne<br>Pabillo From GRC</h1>
+    <p>Ready to learn and grow in the field of Information Technology.</p>
+
+    <img src="k.jpg" width="180" class="hero-img">
+</section>
+
+<section class="about" id="about">
+    <h2>About Me</h2>
+    <p>
+        I am Kristel Anne Pabillo, an IT Course student studying at a Global Reciprocal Colleges. I am eager to learn all about the digital world and take up the challenge of solving technical issues. 
+        I am especially interested in programming, hardware and software development, web development, network engineering, and cybersecurity. I am also interested in the potentialof using emerging technologies, such as cloud computing,
+        video game design, and artificial intelligence, to take advantage of the new opportunities. I believe that the knowledge in IT I gain
+        can help individuals and society as a whole. With the right skills and dedication, I can help to create solutions that make lives safer, easier,and more productive.
+    </p>
+</section>
+
+<section class="services" id="services">
+    <h2>My Services</h2>
+
+    <div class="service-boxes">
+
+        <div class="box">
+            <h3>Website Design & Development</h3>
+            <p>Create a simple portfolio, business, or school project website using HTML, CSS, and JavaScript.</p>
+        </div>
+
+        <div class="box">
+            <h3>Computer Troubleshooting & Maintenance</h3>
+            <p>Fixing basic computer problems (e.g., slow performance, file recovery, virus removal).</p>
+        </div>
+
+        <div class="box">
+            <h3>Data Entry & Database Management</h3>
+            <p>Encoding and organizing data sa Excel, Google Sheets, o basic database systems tulad ng MySQL o Access.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Me</h2>
+
+    <input type="text" placeholder="Your Name">
+    <input type="email" placeholder="Your Email">
+    <textarea rows="4" placeholder="Your Message"></textarea><br>
+
+    <button>Send Message</button>
+</section>
+
+</body>
+</html>
